@@ -1,0 +1,226 @@
+/*
+ * Reliovora Site Diagnostic — Developer and Page Speed screens.
+ * Loaded only on those two admin screens, on top of admin.css.
+ */
+
+.reliovora-jump {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 1rem 0;
+}
+
+.reliovora-jump a {
+	padding: 0.2rem 0.6rem;
+	border: 1px solid #c3c4c7;
+	border-radius: 2px;
+	background: #fff;
+	font-size: 12px;
+	text-decoration: none;
+}
+
+.reliovora-info__fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+	gap: 0.35rem 1.5rem;
+	margin: 0.75rem 0 0;
+}
+
+.reliovora-info__fields > div {
+	display: grid;
+	grid-template-columns: minmax(9rem, 14rem) 1fr;
+	gap: 0.75rem;
+	padding: 0.25rem 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.reliovora-info__fields dt {
+	color: #50575e;
+	font-weight: 600;
+}
+
+.reliovora-info__fields dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.reliovora-export__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	align-items: center;
+}
+
+.reliovora-export__preview textarea {
+	width: 100%;
+	margin-top: 0.5rem;
+	font-family: Consolas, Monaco, "Courier New", monospace;
+	font-size: 12px;
+}
+
+/* Page Speed ------------------------------------------------------------- */
+
+.reliovora-analyzer__form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	align-items: center;
+}
+
+.reliovora-analyzer__quick {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	align-items: center;
+	margin: 0.5rem 0 0;
+}
+
+.reliovora-analyzer__target code {
+	word-break: break-all;
+}
+
+.reliovora-metrics {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+	gap: 0.5rem;
+	margin: 0.75rem 0;
+	padding: 0;
+	list-style: none;
+}
+
+.reliovora-metrics li {
+	padding: 0.5rem 0.75rem;
+	border: 1px solid #dcdcde;
+	border-top: 3px solid #2271b1;
+	background: #fff;
+}
+
+.reliovora-metrics__num {
+	display: block;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.reliovora-metrics__label {
+	display: block;
+	color: #50575e;
+	font-size: 11px;
+	text-transform: uppercase;
+}
+
+.reliovora-causes {
+	margin: 0.75rem 0 0;
+	padding: 0;
+	list-style: none;
+	counter-reset: reliovora-cause;
+}
+
+.reliovora-cause {
+	margin: 0 0 0.75rem;
+	padding: 0.75rem 1rem;
+	border: 1px solid #dcdcde;
+	border-left: 5px solid currentColor;
+	background: #fff;
+}
+
+.reliovora-cause > p {
+	color: #1d2327;
+}
+
+.reliovora-cause__head {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	align-items: baseline;
+}
+
+.reliovora-cause__head h3 {
+	margin: 0;
+	font-size: 15px;
+}
+
+.reliovora-affects {
+	color: #50575e;
+	font-size: 11px;
+	text-transform: uppercase;
+}
+
+.reliovora-badge {
+	display: inline-block;
+	padding: 0.05em 0.5em;
+	border: 1px solid currentColor;
+	border-radius: 2px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+.reliovora-hosts {
+	margin: 0.5rem 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.reliovora-hosts li {
+	display: flex;
+	gap: 0.5rem;
+	align-items: baseline;
+	padding: 0.15rem 0;
+}
+
+/* Field data ------------------------------------------------------------- */
+
+.reliovora-vitals {
+	margin: 1rem 0;
+}
+
+.reliovora-vitals caption {
+	padding: 0.35rem 0;
+	color: #50575e;
+	font-size: 12px;
+	font-weight: 600;
+	text-align: start;
+	text-transform: uppercase;
+}
+
+.reliovora-vitals__note {
+	max-width: 34rem;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.reliovora-vitals__split {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
+	gap: 0 1.5rem;
+}
+
+.reliovora-vitals__settings {
+	margin-top: 1.5rem;
+	padding-top: 1rem;
+	border-top: 1px solid #dcdcde;
+}
+
+.reliovora-rating {
+	display: inline-block;
+	padding: 0.05em 0.5em;
+	border: 1px solid currentColor;
+	border-radius: 2px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.reliovora-rating--good {
+	color: #00804a;
+}
+
+.reliovora-rating--needs-improvement {
+	color: #996800;
+}
+
+.reliovora-rating--poor {
+	color: #b32d2e;
+}
